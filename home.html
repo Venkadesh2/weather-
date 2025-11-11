@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather </title>
+    <link rel="shortcut icon"  href="./img/icon.jpg" type="image/x-icon" style="border-radius: 50%;">
+    <link rel="stylesheet" href="./home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"/>
+</head>
+<body>
+    <main>
+        <section class="search">
+            <input type="text" class="search_input" placeholder="Search" spellcheck="false">
+            <button class="btun"><img src="./img/search.png" alt=""></button>
+        </section>
+        <section class="weather">
+            <img src="./img/mist.png" alt="" class="weather_re">
+            <p class="temperage"><span class="tempspan">0</span><sup>o</sup> C</p>
+            <p class="country" ></p>
+        </section>
+        <section class="wind">
+            <div class="humidity">
+               <div class="humidity_img"> 
+            <img src="./img/humidity.png" alt="">
+             </div>
+            <div class="humidity_text">
+                <p class="hum_text_per"><span class="hum_text">0</span>%</p>
+                <p class="hum_text_text">Humidity</p>
+           
+            </div>
+             </div>
+            <div class="wind_speed">
+                <div class="speed_img">
+                    <img src="./img/wind.png" alt="" class="wind_img">
+                </div>
+                <div class="speed_text">
+                <p class="kmspeeds"><span class="kmspeed">0</span> km/h</p>
+                <p>Wind Speed</p>
+                </div>
+                
+            </div>
+           
+        </section>
+    </main>
+
+    <script src="./home.js"></script>
+</body>
+</html>

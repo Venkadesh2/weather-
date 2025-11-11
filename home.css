@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 100vw;
+    height: 100vh;
+    background-color:rgba(2, 2, 104, 0.856);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* font-size: 16px; */
+}
+main{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    width:40%;
+    height: 90%;
+    padding: 30px 10px;
+    color: #0a99ec;
+    background:linear-gradient(#67fac9,#0a99ec) ;
+    border-radius: 30px;
+}
+                /*! .search */
+.search{
+    width:80%;
+    display: flex;
+    justify-content: space-around;
+}
+.search > .search_input{
+    padding: 15px 90px; 
+    color: black;
+    border: none;
+    border-radius: 20px;
+}
+.search > button{
+    border: none;
+    border-radius: 50%;
+    padding: 10px 20px;
+    cursor: pointer;
+    color: white;
+}
+button>img{
+    width:10px;
+}
+                /* !weather */
+.weather{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+}
+.weather > .weather_re{
+    width:150px;
+}
+.weather > .temperage{
+    font-size: 5em;
+}
+.weather > .country{
+    font-size: 2em;
+}
+                /*! wind */
+.wind{
+    color: white;
+    display: flex;
+    /* flex-direction: column; */
+    align-items: center;
+    justify-content: space-around;
+    width: 80%;
+}
+.wind >.humidity{
+    display: flex;
+    gap:10px;
+}
+.humidity >.humidity_img> img{
+    width: 20px;
+}
+
+.wind > .wind_speed {
+    display: flex;
+    gap: 10px;
+}
+.wind_speed > .speed_img > img{
+    width: 20px;
+}
+
+/* tablet */
+@media (max-width:1200px){
+   main{
+    width: 90%;
+    height: 90%;
+   }
+
+}
+
+/* mobile phone */
+
+@media (max-width:600px){
+    body{
+        display: block;
+        border-radius: 20px;
+    background:linear-gradient(#67fac9,#0a99ec) ;
+        
+    }
+    main{
+     width: 100%;
+     height: 100%;  
+    }
+    .search>.search_input{
+        padding:10px ;
+    }
+    .weather{
+        padding: 10px;
+    }
+    .weather>.weather_re{
+        width: 200px;
+    }
+    .weather>.temperage{
+        font-size: 3em;
+        margin:10px 0px 30px;
+    }
+
+}
+
+
